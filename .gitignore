@@ -33,9 +33,16 @@ data/raw/*.parquet
 data/processed/*.csv
 data/processed/*.parquet
 data/external/*.csv
+data/external/*.xlsx
 data/*.db
 data/*.json
+data/models/*.joblib
+data/pipelines/*.joblib
 !data/**/.gitkeep
+
+# ── Reports ────────────────────────────────────────────────────────────────
+reports/*.html
+reports/*.json
 
 # ── MLflow ─────────────────────────────────────────────────────────────────
 mlruns/
