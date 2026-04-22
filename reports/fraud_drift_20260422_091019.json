@@ -1,0 +1,205 @@
+{
+  "model_type": "fraud",
+  "timestamp": "20260422_091019",
+  "reference_rows": 20000,
+  "current_rows": 5000,
+  "n_features": 30,
+  "dataset_drift": false,
+  "drift_share": 0.5,
+  "n_drifted_features": 5,
+  "drifted_features": [
+    "customer_location_count",
+    "customer_median_amount",
+    "location_change_count",
+    "merchant_diversity",
+    "txn_hour"
+  ],
+  "feature_details": {
+    "amount_log": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.013568,
+      "threshold": 0.1
+    },
+    "amount_to_mean_ratio": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.031459,
+      "threshold": 0.1
+    },
+    "amount_to_median_ratio": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.025287,
+      "threshold": 0.1
+    },
+    "amount_zscore": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.039123,
+      "threshold": 0.1
+    },
+    "customer_device_count": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.067399,
+      "threshold": 0.1
+    },
+    "customer_location_count": {
+      "drifted": true,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.102898,
+      "threshold": 0.1
+    },
+    "customer_mean_amount": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.061645,
+      "threshold": 0.1
+    },
+    "customer_median_amount": {
+      "drifted": true,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.114823,
+      "threshold": 0.1
+    },
+    "customer_std_amount": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.080235,
+      "threshold": 0.1
+    },
+    "device_frequency_ratio": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.025823,
+      "threshold": 0.1
+    },
+    "device_txn_count": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.08813,
+      "threshold": 0.1
+    },
+    "is_geo_mismatch": {
+      "drifted": false,
+      "stattest": "Jensen-Shannon distance",
+      "drift_score": 0.001986,
+      "threshold": 0.1
+    },
+    "is_high_amount": {
+      "drifted": false,
+      "stattest": "Jensen-Shannon distance",
+      "drift_score": 0.005533,
+      "threshold": 0.1
+    },
+    "is_late_night": {
+      "drifted": false,
+      "stattest": "Jensen-Shannon distance",
+      "drift_score": 0.003796,
+      "threshold": 0.1
+    },
+    "is_new_device": {
+      "drifted": false,
+      "stattest": "Jensen-Shannon distance",
+      "drift_score": 0.002509,
+      "threshold": 0.1
+    },
+    "is_rapid_succession": {
+      "drifted": false,
+      "stattest": "Jensen-Shannon distance",
+      "drift_score": 0.004163,
+      "threshold": 0.1
+    },
+    "is_rare_device": {
+      "drifted": false,
+      "stattest": "Jensen-Shannon distance",
+      "drift_score": 0.000517,
+      "threshold": 0.1
+    },
+    "is_rare_location": {
+      "drifted": false,
+      "stattest": "Jensen-Shannon distance",
+      "drift_score": 0.00262,
+      "threshold": 0.1
+    },
+    "is_weekend": {
+      "drifted": false,
+      "stattest": "Jensen-Shannon distance",
+      "drift_score": 0.001178,
+      "threshold": 0.1
+    },
+    "location_change_count": {
+      "drifted": true,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.102538,
+      "threshold": 0.1
+    },
+    "location_frequency_ratio": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.031421,
+      "threshold": 0.1
+    },
+    "merchant_diversity": {
+      "drifted": true,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.119861,
+      "threshold": 0.1
+    },
+    "time_since_last_txn": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.036386,
+      "threshold": 0.1
+    },
+    "txn_count_1h": {
+      "drifted": false,
+      "stattest": "Jensen-Shannon distance",
+      "drift_score": 0.001545,
+      "threshold": 0.1
+    },
+    "txn_count_24h": {
+      "drifted": false,
+      "stattest": "Jensen-Shannon distance",
+      "drift_score": 0.008308,
+      "threshold": 0.1
+    },
+    "txn_day_of_week": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.009629,
+      "threshold": 0.1
+    },
+    "txn_hour": {
+      "drifted": true,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.125774,
+      "threshold": 0.1
+    },
+    "txn_rate_1h": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.021408,
+      "threshold": 0.1
+    },
+    "txn_sum_1h": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.021175,
+      "threshold": 0.1
+    },
+    "txn_sum_24h": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.027399,
+      "threshold": 0.1
+    }
+  },
+  "quality_issues": {
+    "missing_value_changes": {},
+    "issues_detected": false
+  },
+  "html_path": "C:\\Users\\rajus\\Documents\\Machine Learning Engineer Projects\\Unified-Risk-Retention-Intelligence-System\\reports\\fraud_drift_20260422_091019.html",
+  "json_path": null
+}

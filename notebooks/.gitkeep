@@ -1,0 +1,3 @@
+# notebooks/
+# Jupyter notebooks for EDA, experimentation, and prototyping.
+# Naming convention: XX_description.ipynb (e.g., 01_churn_eda.ipynb)

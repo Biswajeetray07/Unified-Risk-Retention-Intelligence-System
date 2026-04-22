@@ -1,0 +1,178 @@
+{
+  "model_type": "churn",
+  "timestamp": "20260422_100204",
+  "reference_rows": 2000,
+  "current_rows": 500,
+  "n_features": 25,
+  "dataset_drift": false,
+  "drift_share": 0.5,
+  "n_drifted_features": 8,
+  "drifted_features": [
+    "contract_commitment",
+    "has_support_tickets",
+    "is_high_value_at_risk",
+    "is_inactive",
+    "is_new_customer",
+    "is_power_user",
+    "session_intensity",
+    "tenure_bucket_encoded"
+  ],
+  "feature_details": {
+    "avg_session_depth": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.03501,
+      "threshold": 0.1
+    },
+    "charge_growth_ratio": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.030836,
+      "threshold": 0.1
+    },
+    "charge_per_login": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.078031,
+      "threshold": 0.1
+    },
+    "contract_commitment": {
+      "drifted": true,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.116306,
+      "threshold": 0.1
+    },
+    "engagement_ratio": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.042745,
+      "threshold": 0.1
+    },
+    "has_support_tickets": {
+      "drifted": true,
+      "stattest": "Jensen-Shannon distance",
+      "drift_score": 0.832555,
+      "threshold": 0.1
+    },
+    "inactivity_severity": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.060789,
+      "threshold": 0.1
+    },
+    "is_high_value_at_risk": {
+      "drifted": true,
+      "stattest": "Jensen-Shannon distance",
+      "drift_score": 0.832555,
+      "threshold": 0.1
+    },
+    "is_inactive": {
+      "drifted": true,
+      "stattest": "Jensen-Shannon distance",
+      "drift_score": 0.832555,
+      "threshold": 0.1
+    },
+    "is_new_customer": {
+      "drifted": true,
+      "stattest": "Jensen-Shannon distance",
+      "drift_score": 0.832555,
+      "threshold": 0.1
+    },
+    "is_power_user": {
+      "drifted": true,
+      "stattest": "Jensen-Shannon distance",
+      "drift_score": 0.832555,
+      "threshold": 0.1
+    },
+    "login_frequency_norm": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.065756,
+      "threshold": 0.1
+    },
+    "monthly_to_total_ratio": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.053258,
+      "threshold": 0.1
+    },
+    "rfm_f_score": {
+      "drifted": false,
+      "stattest": "Jensen-Shannon distance",
+      "drift_score": 0.0,
+      "threshold": 0.1
+    },
+    "rfm_frequency": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.065704,
+      "threshold": 0.1
+    },
+    "rfm_m_score": {
+      "drifted": false,
+      "stattest": "Jensen-Shannon distance",
+      "drift_score": 0.0,
+      "threshold": 0.1
+    },
+    "rfm_monetary": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.03556,
+      "threshold": 0.1
+    },
+    "rfm_r_score": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.062719,
+      "threshold": 0.1
+    },
+    "rfm_recency": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.037805,
+      "threshold": 0.1
+    },
+    "rfm_score": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.068963,
+      "threshold": 0.1
+    },
+    "session_intensity": {
+      "drifted": true,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.103104,
+      "threshold": 0.1
+    },
+    "session_quality_score": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.071002,
+      "threshold": 0.1
+    },
+    "support_burden": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.048813,
+      "threshold": 0.1
+    },
+    "tenure_bucket_encoded": {
+      "drifted": true,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.107814,
+      "threshold": 0.1
+    },
+    "tenure_months": {
+      "drifted": false,
+      "stattest": "Wasserstein distance (normed)",
+      "drift_score": 0.038866,
+      "threshold": 0.1
+    }
+  },
+  "quality_issues": {
+    "missing_value_changes": {},
+    "issues_detected": false
+  },
+  "html_path": "C:\\Users\\rajus\\Documents\\Machine Learning Engineer Projects\\Unified-Risk-Retention-Intelligence-System\\reports\\churn_drift_20260422_100204.html",
+  "json_path": null
+}

@@ -1,0 +1,3 @@
+# data/processed/
+# Store cleaned, preprocessed, and feature-engineered datasets here.
+# These are the outputs of src/data/preprocessing.py and src/features/.

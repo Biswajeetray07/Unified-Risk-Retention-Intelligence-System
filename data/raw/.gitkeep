@@ -1,0 +1,4 @@
+# data/raw/
+# Store raw, unmodified Kaggle datasets here.
+# Examples: IBM Telco Churn, Bank Churn, Credit Card Fraud, IEEE Fraud
+# NEVER modify files in this directory — treat as immutable source.
